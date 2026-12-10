@@ -1,5 +1,5 @@
 // Add only official payment details supplied and verified by Chinni Foundation.
-const TRUST_UPI_ID = "";
+const TRUST_UPI_ID = "9959493546@paytm";
 // Set this to the relative path of the QR image supplied by the Foundation.
 const TRUST_UPI_QR_IMAGE = "";
 const TRUST_DISPLAY_NAME = "Chinni Foundation";
@@ -104,7 +104,7 @@ document.querySelector("#upi-button").addEventListener("click", () => {
     return;
   }
   if (!TRUST_UPI_ID || !TRUST_UPI_ID.includes("@")) {
-    showToast("UPI payment is unavailable until Chinni Foundation supplies its verified UPI ID.");
+    showToast("UPI payment is not configured. Please contact Chinni Foundation.");
     return;
   }
   const paymentUrl = new URL("upi://pay");
